@@ -1,0 +1,161 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial;
+font-family: 'Irish Grover', cursive;
+
+}
+
+body{
+background:black;
+color:white;
+}
+
+
+header{
+background:#f1b434;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:40px;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+font-size:20px;
+font-weight:bold;
+transition:0.3s;
+font-family: 'Italiana', serif;
+}
+
+nav a:hover{
+color:red;
+}
+
+
+.home{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+}
+
+.home-text h1{
+font-size:80px;
+color:#f1b434;
+font-family: 'Ranchers', cursive;
+}
+
+.home-text h2{
+font-size:40px;
+margin-bottom:20px;
+font-family: 'Rampart One', cursive;
+}
+
+.home-img h2{
+font-family: 'Potta One', cursive;
+font-size:40px;
+}
+
+.slogan{
+background:red;
+padding:15px;
+width:280px;
+text-align:center;
+font-family: 'Reggae One', cursive;
+}
+
+.home-img img{
+width:350px;
+margin-top:20px;
+}
+
+
+.menu{
+padding:60px 80px;
+}
+
+.titulo{
+font-size:40px;
+margin-bottom:30px;
+color:#f1b434;
+}
+
+.item{
+display:flex;
+align-items:center;
+background:#f1b434;
+color:black;
+margin-bottom:20px;
+padding:15px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.item:hover{
+transform:scale(1.03);
+}
+
+.item img{
+width:120px;
+margin-right:20px;
+}
+
+.info{
+flex:1;
+}
+
+.preco{
+background:#f7d8a4;
+padding:20px;
+border-radius:50%;
+font-weight:bold;
+}
+
+
+.whatsapp{
+position:fixed;
+bottom:30px;
+right:30px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+
+@media (max-width:900px){
+
+.home{
+flex-direction:column;
+text-align:center;
+}
+
+.home-text h1{
+font-size:50px;
+}
+
+.home-img img{
+width:250px;
+}
+
+nav ul{
+gap:20px;
+}
+
+}
